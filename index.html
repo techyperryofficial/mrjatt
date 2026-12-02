@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>Mr Jatt - Official Site </title>
+<meta name="description" content="Mr Jatt official site. Mr Jatt Com and Mr-Jatt for Punjabi, Hindi and latest music. Fast, clean and mobile friendly.">
+<meta name="keywords" content="mr jatt, mr jatt com, mr-jatt, mrjatt, mr jatt official, mr jatt music, punjabi songs, hindi songs">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0f0f0f">
+<link rel="canonical" href="https://mrjatt.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mr Jatt — Official Site">
+<meta property="og:description" content="Mr Jatt Com and Mr-Jatt. Your home for Punjabi, Hindi and latest music.">
+<meta property="og:url" content="https://mrjatt.github.io/">
+<meta property="og:site_name" content="Mr Jatt">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mr Jatt — Official Site">
+<meta name="twitter:description" content="Mr Jatt Com and Mr-Jatt. Punjabi, Hindi and latest music.">
+
+<!-- Structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Mr Jatt",
+  "alternateName": ["Mr Jatt Com", "Mr-Jatt", "MrJatt"],
+  "url": "https://mrjatt.github.io/",
+  "description": "Mr Jatt official site for Punjabi, Hindi and latest music."
+}
+</script>
+
+<style>
+  :root {
+    --bg: #0d0d0f;
+    --panel: #16161a;
+    --panel-2: #1d1d23;
+    --line: #2a2a32;
+    --text: #f2f2f5;
+    --muted: #9a9aa8;
+    --accent: #ffb347;
+    --accent-2: #ff7a45;
+    --radius: 16px;
+    --max: 1100px;
+    --pad: clamp(16px, 4vw, 32px);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', Roboto, system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  img, svg { display: block; max-width: 100%; }
+
+  /* ---------- HEADER ---------- */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(13, 13, 15, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .nav {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 14px var(--pad);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    font-size: clamp(1.15rem, 2.5vw, 1.4rem);
+    letter-spacing: -0.02em;
+  }
+
+  .brand-mark {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    display: grid;
+    place-items: center;
+    font-size: 1rem;
+    color: #1a1a1a;
+    font-weight: 900;
+    flex-shrink: 0;
+  }
+
+  .brand span em { color: var(--accent); font-style: normal; }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: clamp(12px, 2.5vw, 28px);
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+
+  .nav-links a { transition: color 0.15s; }
+  .nav-links a:hover { color: var(--text); }
+
+  .nav-cta {
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    color: #1a1a1a !important;
+    font-weight: 700;
+    padding: 9px 18px;
+    border-radius: 999px;
+    white-space: nowrap;
+    transition: transform 0.15s, filter 0.15s;
+  }
+  .nav-cta:hover { transform: translateY(-1px); filter: brightness(1.05); }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: clamp(40px, 9vw, 90px) var(--pad) clamp(30px, 6vw, 60px);
+    text-align: center;
+  }
+
+  .eyebrow {
+    display: inline-block;
+    font-size: 0.78rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 700;
+    margin-bottom: 18px;
+    padding: 6px 14px;
+    border: 1px solid rgba(255, 179, 71, 0.3);
+    border-radius: 999px;
+    background: rgba(255, 179, 71, 0.06);
+  }
+
+  .hero h1 {
+    font-size: clamp(2.4rem, 8vw, 4.6rem);
+    line-height: 1.05;
+    letter-spacing: -0.04em;
+    font-weight: 900;
+    margin-bottom: 18px;
+  }
+
+  .hero h1 .grad {
+    background: linear-gradient(120deg, var(--accent), var(--accent-2));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .hero p.lead {
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+    color: var(--muted);
+    max-width: 620px;
+    margin: 0 auto 32px;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 30px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    border: none;
+    font-family: inherit;
+    transition: transform 0.15s, filter 0.15s, background 0.15s;
+    text-align: center;
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    color: #1a1a1a;
+  }
+  .btn-primary:hover { transform: translateY(-2px); filter: brightness(1.06); }
+
+  .btn-ghost {
+    background: var(--panel);
+    color: var(--text);
+    border: 1px solid var(--line);
+  }
+  .btn-ghost:hover { background: var(--panel-2); transform: translateY(-2px); }
+
+  /* ---------- KEYWORD BAR ---------- */
+  .kw-bar {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 0 var(--pad) 10px;
+  }
+
+  .kw-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 18px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+
+  .kw {
+    font-size: 0.85rem;
+    color: var(--muted);
+    background: var(--panel-2);
+    border: 1px solid var(--line);
+    padding: 8px 16px;
+    border-radius: 999px;
+    white-space: nowrap;
+    transition: color 0.15s, border-color 0.15s;
+  }
+  .kw:hover { color: var(--accent); border-color: rgba(255, 179, 71, 0.4); }
+
+  /* ---------- SECTIONS ---------- */
+  section.block {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: clamp(36px, 7vw, 70px) var(--pad);
+  }
+
+  .section-head {
+    text-align: center;
+    margin-bottom: clamp(28px, 5vw, 46px);
+  }
+
+  .section-head h2 {
+    font-size: clamp(1.6rem, 4.5vw, 2.4rem);
+    letter-spacing: -0.03em;
+    font-weight: 800;
+    margin-bottom: 10px;
+  }
+
+  .section-head p {
+    color: var(--muted);
+    max-width: 560px;
+    margin: 0 auto;
+    font-size: clamp(0.95rem, 2vw, 1.05rem);
+  }
+
+  /* ---------- CARDS ---------- */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+  }
+
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 26px 22px;
+    transition: transform 0.18s, border-color 0.18s, background 0.18s;
+  }
+
+  .card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(255, 179, 71, 0.35);
+    background: var(--panel-2);
+  }
+
+  .card-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: rgba(255, 179, 71, 0.1);
+    border: 1px solid rgba(255, 179, 71, 0.25);
+    display: grid;
+    place-items: center;
+    font-size: 1.3rem;
+    margin-bottom: 16px;
+  }
+
+  .card h3 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    letter-spacing: -0.01em;
+  }
+
+  .card p {
+    font-size: 0.94rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  /* ---------- ABOUT ---------- */
+  .about-wrap {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: clamp(24px, 5vw, 44px);
+  }
+
+  .about-wrap p {
+    color: #c9c9d2;
+    font-size: clamp(0.96rem, 2vw, 1.05rem);
+    margin-bottom: 16px;
+  }
+  .about-wrap p:last-child { margin-bottom: 0; }
+
+  .about-wrap strong { color: var(--text); }
+
+  /* ---------- FAQ ---------- */
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 760px;
+    margin: 0 auto;
+  }
+
+  .faq-item {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+  }
+
+  .faq-q {
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    border: none;
+    color: var(--text);
+    font-family: inherit;
+    font-size: clamp(0.98rem, 2vw, 1.05rem);
+    font-weight: 600;
+    padding: 18px 22px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    transition: background 0.15s;
+  }
+  .faq-q:hover { background: var(--panel-2); }
+
+  .faq-q .plus {
+    color: var(--accent);
+    font-size: 1.4rem;
+    font-weight: 400;
+    line-height: 1;
+    transition: transform 0.2s;
+    flex-shrink: 0;
+  }
+  .faq-item.open .plus { transform: rotate(45deg); }
+
+  .faq-a {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.28s ease;
+  }
+  .faq-a-inner {
+    padding: 0 22px 20px;
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.65;
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer {
+    margin-top: auto;
+    border-top: 1px solid var(--line);
+    background: var(--panel);
+  }
+
+  .foot {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 34px var(--pad);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .foot .brand { font-size: 1.1rem; }
+
+  .foot-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: clamp(14px, 3vw, 26px);
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  .foot-links a:hover { color: var(--accent); }
+
+  .foot-bottom {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 0 var(--pad) 26px;
+    font-size: 0.82rem;
+    color: #6f6f7d;
+  }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 720px) {
+    .nav-links { display: none; }
+    .hero-actions .btn { flex: 1 1 100%; }
+    .kw-inner { padding: 14px; }
+    .kw { font-size: 0.8rem; padding: 7px 13px; }
+    .foot { flex-direction: column; text-align: center; }
+    .foot-links { justify-content: center; }
+  }
+
+  @media (max-width: 380px) {
+    .brand { font-size: 1rem; }
+    .brand-mark { width: 30px; height: 30px; }
+  }
+
+  /* respect reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; scroll-behavior: auto !important; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav" aria-label="Main navigation">
+    <a href="#" class="brand" aria-label="Mr Jatt home">
+      <span class="brand-mark">MJ</span>
+      <span>Mr Jatt <em></em></span>
+    </a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#features">Features</a>
+      <a href="#faq">FAQ</a>
+      <a href="#start" class="nav-cta">Get Started</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="start">
+    <span class="eyebrow">Official Site</span>
+    <h1>Mr Jatt <span class="grad"></span></h1>
+    <p class="lead">
+      Welcome to the official Mr Jatt site — also known as Mr Jatt Com and Mr-Jatt.
+      One clean place for Punjabi, Hindi and the latest music.
+    </p>
+    <div class="hero-actions">
+      <a href="#features" class="btn btn-primary">Explore Music</a>
+      <a href="#about" class="btn btn-ghost">Learn More</a>
+    </div>
+  </section>
+
+  <div class="kw-bar">
+    <div class="kw-inner">
+      <span class="kw">Mr Jatt</span>
+      <span class="kw">Mr Jatt Com</span>
+      <span class="kw">Mr-Jatt</span>
+      <span class="kw">MrJatt</span>
+      <span class="kw">Punjabi Songs</span>
+      <span class="kw">Hindi Songs</span>
+      <span class="kw">Latest Music</span>
+    </div>
+  </div>
+
+  <section class="block" id="features">
+    <div class="section-head">
+      <h2>Why Mr Jatt</h2>
+      <p>Simple, fast and built for music lovers on every device.</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="card-icon">🎵</div>
+        <h3>Punjabi &amp; Hindi</h3>
+        <p>A wide collection of Punjabi and Hindi tracks, from new releases to timeless favourites.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">⚡</div>
+        <h3>Fast &amp; Light</h3>
+        <p>Optimized pages that load quickly on both desktop and Android, even on slower connections.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">📱</div>
+        <h3>Mobile First</h3>
+        <p>Fully responsive design — the same clean experience on PC, tablet and Android phones.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🔍</div>
+        <h3>Easy Discovery</h3>
+        <p>Browse by category and find the music you want without clutter or pop-ups.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="section-head">
+      <h2>About Mr Jatt</h2>
+      <p>Official page for the Mr Jatt Com / Mr-Jatt brand.</p>
+    </div>
+    <div class="about-wrap">
+      <p>
+        <strong>Mr Jatt</strong> — commonly searched as <strong>Mr Jatt Com</strong> and <strong>Mr-Jatt</strong> —
+        is a music-focused brand serving Punjabi and Hindi listeners. This page is the official
+        landing site for the brand.
+      </p>
+      <p>
+        Our goal is simple: give visitors a fast, clean and reliable place to discover music.
+        No unnecessary steps, no confusing navigation. Whether you are on a desktop PC or an
+        Android phone, the experience stays consistent and smooth.
+      </p>
+      <p>
+        We keep improving the site with performance and accessibility in mind. The page you are
+        on is lightweight, responsive and search-engine friendly, so people searching for
+        <strong>Mr Jatt</strong>, <strong>Mr Jatt Com</strong> or <strong>Mr-Jatt</strong>
+        can find the official page easily.
+      </p>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="section-head">
+      <h2>Frequently Asked</h2>
+      <p>Quick answers about the Mr Jatt site.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          What is Mr Jatt Com?
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">
+            Mr Jatt Com is the official site for the Mr Jatt music brand. It is also searched
+            as Mr-Jatt and MrJatt, and focuses on Punjabi and Hindi music.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          Is the site mobile friendly?
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">
+            Yes. The layout is responsive and optimized for Android phones, tablets and desktop
+            PCs. It adjusts automatically to your screen size.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          What kind of music does Mr Jatt cover?
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">
+            The focus is on Punjabi and Hindi music, including latest releases and popular
+            favourites. The catalogue is organized to make discovery straightforward.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          Does the site work on slow internet?
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">
+            Yes. The page is kept lightweight with minimal scripts and optimized CSS, so it
+            loads reasonably well even on slower mobile connections.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot">
+    <a href="#" class="brand">
+      <span class="brand-mark">MJ</span>
+      <span>Mr Jatt <em>Com</em></span>
+    </a>
+    <div class="foot-links">
+      <a href="#about">About</a>
+      <a href="#features">Features</a>
+      <a href="#faq">FAQ</a>
+      <a href="#start">Top</a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    &copy; <span id="year">2025</span> Mr Jatt — Official Site. Mr Jatt Com &amp; Mr-Jatt.
+  </div>
+</footer>
+
+<script>
+  // Year auto-update
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // FAQ accordion (accessible, no dependencies)
+  (function () {
+    var items = document.querySelectorAll('.faq-item');
+    items.forEach(function (item) {
+      var btn = item.querySelector('.faq-q');
+      var panel = item.querySelector('.faq-a');
+      btn.addEventListener('click', function () {
+        var isOpen = item.classList.contains('open');
+
+        // close all
+        items.forEach(function (other) {
+          other.classList.remove('open');
+          var oBtn = other.querySelector('.faq-q');
+          var oPanel = other.querySelector('.faq-a');
+          oBtn.setAttribute('aria-expanded', 'false');
+          oPanel.style.maxHeight = null;
+        });
+
+        // open clicked if it was closed
+        if (!isOpen) {
+          item.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+          panel.style.maxHeight = panel.scrollHeight + 'px';
+        }
+      });
+    });
+  })();
+
+  // Smooth scroll fallback for older Android browsers
+  document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+    anchor.addEventListener('click', function (e) {
+      var targetId = this.getAttribute('href');
+      if (targetId === '#' || targetId.length < 2) return;
+      var target = document.querySelector(targetId);
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+</script>
+</body>
+</html>
